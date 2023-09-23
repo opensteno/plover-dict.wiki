@@ -4,8 +4,6 @@ This page is an attempt to codify what we know of as 'Plover theory' -- the sten
 * Word Starters and Enders
 * Mandatory Outlines
 * Phrasing
-
-
 * [Fingerspelling](https://github.com/openstenoproject/plover-dict/wiki/Theory-Spec-–-Fingerspelling)
 * [Numbers](https://github.com/openstenoproject/plover-dict/wiki/Theory-Spec-–-Numbers)
 * [Symbols](https://github.com/openstenoproject/plover-dict/wiki/Theory-Spec-–-Symbols)
