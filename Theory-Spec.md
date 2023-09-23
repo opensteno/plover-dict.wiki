@@ -2,6 +2,72 @@ This page is an attempt to codify what we know of as 'Plover theory' -- the sten
 
 # Phonetics
 
+### Left Bank
+
+|  IPA | Spelling | Chord     |   IPA | Spelling | Chord     |   IPA | Spelling | Chord          |
+| ---: | :------- | :-------- | ----: | :------- | :-------- | ----: | :------- | :------------- |
+|  /m/ | **m**    | `PH`      |   /g/ | **g**    | `TKPW`    |  /sk/ | **sc**   | `SK`           |
+|  /n/ | **n**    | `TPH`     |       | **gh**   | `TKPW`    |       | **sch**  | `SK`           |
+|      | **gn**   | `TPH`     |       | **gu**   | `TKPW`    | /skl/ | **scl**  | `SKHR`         |
+|      | **kn**   | `TPH`     |  /gl/ | **gl**   | `TKPWHR`  | /skr/ | **scr**  | `SKR`          |
+|  /p/ | **p**    | `P`       |  /gr/ | **gr**   | `TKPWR`   | /skw/ | **squ**  | `SKW`          |
+| /pl/ | **pl**   | `PHR`     |   /f/ | **f**    | `TP`      |  /sl/ | **sl**   | `SHR`          |
+| /pr/ | **pr**   | `PR`      |       | **ph**   | `TP`      |  /sw/ | **sw**   | `SW`           |
+|  /b/ | **b**    | `PW`      |  /fl/ | **fl**   | `TPHR`    |   /z/ | **z**    | `S*`, `STKPW*` |
+| /bl/ | **bl**   | `PWHR`    |  /fr/ | **fr**   | `TPR`     |   /ʃ/ | **sh**   | `SH`           |
+| /br/ | **br**   | `PWR`     |   /v/ | **v**    | `SR`      |       | **sch**  | `SH`, `SKH`    |
+|  /t/ | **t**    | `T`       |   /θ/ | **th**   | `TH`      |  /ʃr/ | **shr**  | `SHR`          |
+|      | **th**   | `TH`      |  /θr/ | **thr**  | `THR`     |  /ʃw/ | **schw** | `SKWH`         |
+| /tr/ | **tr**   | `TR`      |  /θw/ | **thw**  | `TWH`     |   /ʒ/ | **g**    | `SKWR`         |
+| /tw/ | **tw**   | `TW`      |   /ð/ | **th**   | `TH`      |   /h/ | **h**    | `H`            |
+|  /d/ | **d**    | `TK`      |   /s/ | **s**    | `S`       |       | **wh**   | `WH`           |
+|  /k/ | **k**    | `K`       |       | **sc**   | `S`, `SK` |   /r/ | **r**    | `R`            |
+|      | **c**    | `K`       |       | **c**    | `S`, `KR` |       | **rh**   | `R`            |
+|      | **ch**   | `K`, `KH` |  /sm/ | **sm**   | `SPH`     |       | **wr**   | `WR`           |
+| /kl/ | **cl**   | `KHR`     |  /sn/ | **sn**   | `STPH`    |   /l/ | **l**    | `HR`           |
+|      | **chl**  | `KHR`     |  /sp/ | **sp**   | `SP`      |   /j/ | **y**    | `KWR`          |
+|      | **kl**   | `KHR`     | /spl/ | **spl**  | `SPHR`    |   /w/ | **w**    | `W`            |
+| /kr/ | **cr**   | `KR`      | /spr/ | **spr**  | `SPR`     |       | **wh**   | `WH`           |
+|      | **chr**  | `KR`      |  /st/ | **st**   | `ST`      |  /tʃ/ | **ch**   | `KH`           |
+|      | **kr**   | `KR`      | /str/ | **str**  | `STR`     |  /dʒ/ | **j**    | `SKWR`         |
+| /kw/ | **qu**   | `KW`      |       |          |           |       | **g**    | `SKWR`         |
+
+### Vowels
+
+Plover theory's vowels are based on the system of 'long' and 'short' vowels
+used when teaching English in the classroom. This will largely only be familiar
+to native speakers of American English dialects, so approximate corresponding
+lexical sets as defined by Wells (1982) are also included here.
+
+|       Vowel | Lexical sets             |             Chord             |
+| ----------: | :----------------------- | :---------------------------: |
+| **short A** | TRAP, BATH, PALM, START  |              `A`              |
+| **short E** | DRESS                    |              `E`              |
+| **short I** | KIT, happY               |             `EU`              |
+| **short O** | LOT, CLOTH, NORTH, FORCE |              `O`              |
+| **short U** | STRUT, FOOT              |              `U`              |
+|             |                          |                               |
+|  **long A** | FACE, SQUARE             |             `AEU`             |
+|  **long E** | FLEECE, NEAR             |             `AOE`             |
+|  **long I** | PRICE                    |            `AOEU`             |
+|  **long O** | GOAT                     |             `OE`              |
+|  **long U** | CURE, GOOSE              |             `AOU`             |
+|             |                          |                               |
+|      **OO** | FOOT, GOOSE              |             `AO`              |
+|      **AW** | PALM, THOUGHT            |             `AU`              |
+|      **OW** | MOUTH                    |             `OU`              |
+|      **OY** | CHOICE                   |             `OEU`             |
+|             |                          |                               |
+|             | commA                    |   short vowel<br>(spelling)   |
+|             | NURSE, lettER            | short vowel + R<br>(spelling) |
+
+Lexical sets that appear in the list multiple times, such as PALM and FOOT,
+have different chords based on spelling, for example _look_ using `AO` and
+_put_ using `U`. Other exceptions may also exist to account for spelling when
+resolving homophone conflicts.
+
+### Right Bank
+
 TODO
 
 # Fingerspelling
