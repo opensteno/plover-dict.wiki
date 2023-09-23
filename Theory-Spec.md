@@ -6,33 +6,32 @@ This page is an attempt to codify what we know of as 'Plover theory' -- the sten
 
 |  IPA | Spelling | Chord     |   IPA | Spelling | Chord     |   IPA | Spelling | Chord          |
 | ---: | :------- | :-------- | ----: | :------- | :-------- | ----: | :------- | :------------- |
-|  /m/ | **m**    | `PH`      |   /g/ | **g**    | `TKPW`    | /skl/ | **scl**  | `SKHR`         |
-|  /n/ | **n**    | `TPH`     |       | **gh**   | `TKPW`    | /skr/ | **scr**  | `SKR`          |
-|      | **gn**   | `TPH`     |       | **gu**   | `TKPW`    | /skw/ | **squ**  | `SKW`          |
-|      | **kn**   | `TPH`     |  /gl/ | **gl**   | `TKPWHR`  |  /sl/ | **sl**   | `SHR`          |
-|  /p/ | **p**    | `P`       |  /gr/ | **gr**   | `TKPWR`   |  /sw/ | **sw**   | `SW`           |
-| /pl/ | **pl**   | `PHR`     |   /f/ | **f**    | `TP`      |   /z/ | **z**    | `S*`, `STKPW*` |
-| /pr/ | **pr**   | `PR`      |       | **ph**   | `TP`      |   /ʃ/ | **sh**   | `SH`           |
-|  /b/ | **b**    | `PW`      |  /fl/ | **fl**   | `TPHR`    |       | **sch**  | `SH`, `SKH`    |
-| /bl/ | **bl**   | `PWHR`    |  /fr/ | **fr**   | `TPR`     |  /ʃr/ | **shr**  | `SHR`          |
-| /br/ | **br**   | `PWR`     |   /v/ | **v**    | `SR`      |  /ʃw/ | **schw** | `SKWH`         |
-|  /t/ | **t**    | `T`       |   /θ/ | **th**   | `TH`      |   /ʒ/ | **g**    | `SKWR`         |
-|      | **th**   | `TH`      |  /θr/ | **thr**  | `THR`     |   /h/ | **h**    | `H`            |
-| /tr/ | **tr**   | `TR`      |  /θw/ | **thw**  | `TWH`     |       | **wh**   | `WH`           |
-| /tw/ | **tw**   | `TW`      |   /ð/ | **th**   | `TH`      |   /r/ | **r**    | `R`            |
-|  /d/ | **d**    | `TK`      |   /s/ | **s**    | `S`       |       | **rh**   | `R`            |
-|  /k/ | **k**    | `K`       |       | **sc**   | `S`, `SK` |       | **wr**   | `WR`           |
-|      | **c**    | `K`       |       | **c**    | `S`, `KR` |   /l/ | **l**    | `HR`           |
-|      | **ch**   | `K`, `KH` |  /sm/ | **sm**   | `SPH`     |   /j/ | **y**    | `KWR`          |
-| /kl/ | **cl**   | `KHR`     |  /sn/ | **sn**   | `STPH`    |   /w/ | **w**    | `W`            |
-|      | **chl**  | `KHR`     |  /sp/ | **sp**   | `SP`      |       | **wh**   | `WH`           |
-|      | **kl**   | `KHR`     | /spl/ | **spl**  | `SPHR`    |  /tʃ/ | **ch**   | `KH`           |
-| /kr/ | **cr**   | `KR`      | /spr/ | **spr**  | `SPR`     |  /dʒ/ | **j**    | `SKWR`         |
-|      | **chr**  | `KR`      |  /st/ | **st**   | `ST`      |       | **g**    | `SKWR`         |
-|      | **kr**   | `KR`      | /str/ | **str**  | `STR`     |       |          |                |
-| /kw/ | **qu**   | `KW`      |  /sk/ | **sc**   | `SK`      |       |          |                |
-|      |          |           |       | **sk**   | `SK`      |       |          |                |
-|      |          |           |       | **sch**  | `SK`      |       |          |                |
+|  /m/ | **m**    | `PH`      |   /g/ | **g**    | `TKPW`    |  /sk/ | **sc**   | `SK`           |
+|  /n/ | **n**    | `TPH`     |       | **gh**   | `TKPW`    |       | **sch**  | `SK`           |
+|      | **gn**   | `TPH`     |       | **gu**   | `TKPW`    |       | **sk**   | `SK`           |
+|      | **kn**   | `TPH`     |  /gl/ | **gl**   | `TKPWHR`  | /skl/ | **scl**  | `SKHR`         |
+|  /p/ | **p**    | `P`       |  /gr/ | **gr**   | `TKPWR`   | /skr/ | **scr**  | `SKR`          |
+| /pl/ | **pl**   | `PHR`     |   /f/ | **f**    | `TP`      | /skw/ | **squ**  | `SKW`          |
+| /pr/ | **pr**   | `PR`      |       | **ph**   | `TP`      |  /sl/ | **sl**   | `SHR`          |
+|  /b/ | **b**    | `PW`      |  /fl/ | **fl**   | `TPHR`    |  /sw/ | **sw**   | `SW`           |
+| /bl/ | **bl**   | `PWHR`    |  /fr/ | **fr**   | `TPR`     |   /z/ | **z**    | `S*`, `STKPW*` |
+| /br/ | **br**   | `PWR`     |   /v/ | **v**    | `SR`      |   /ʃ/ | **sh**   | `SH`           |
+|  /t/ | **t**    | `T`       |   /θ/ | **th**   | `TH`      |       | **sch**  | `SH`, `SKH`    |
+|      | **th**   | `TH`      |  /θr/ | **thr**  | `THR`     |  /ʃr/ | **shr**  | `SHR`          |
+| /tr/ | **tr**   | `TR`      |  /θw/ | **thw**  | `TWH`     |  /ʃw/ | **schw** | `SKWH`         |
+| /tw/ | **tw**   | `TW`      |   /ð/ | **th**   | `TH`      |   /ʒ/ | **g**    | `SKWR`         |
+|  /d/ | **d**    | `TK`      |   /s/ | **s**    | `S`       |   /h/ | **h**    | `H`            |
+|  /k/ | **k**    | `K`       |       | **sc**   | `S`, `SK` |       | **wh**   | `WH`           |
+|      | **c**    | `K`       |       | **c**    | `S`, `KR` |   /r/ | **r**    | `R`            |
+|      | **ch**   | `K`, `KH` |  /sm/ | **sm**   | `SPH`     |       | **rh**   | `R`            |
+| /kl/ | **cl**   | `KHR`     |  /sn/ | **sn**   | `STPH`    |       | **wr**   | `WR`           |
+|      | **chl**  | `KHR`     |  /sp/ | **sp**   | `SP`      |   /l/ | **l**    | `HR`           |
+|      | **kl**   | `KHR`     | /spl/ | **spl**  | `SPHR`    |   /j/ | **y**    | `KWR`          |
+| /kr/ | **cr**   | `KR`      | /spr/ | **spr**  | `SPR`     |   /w/ | **w**    | `W`            |
+|      | **chr**  | `KR`      |  /st/ | **st**   | `ST`      |       | **wh**   | `WH`           |
+|      | **kr**   | `KR`      | /str/ | **str**  | `STR`     |  /tʃ/ | **ch**   | `KH`           |
+| /kw/ | **qu**   | `KW`      |       |          |           |  /dʒ/ | **j**    | `SKWR`         |
+|      |          |           |       |          |           |       | **g**    | `SKWR`         |
 
 ### Vowels
 
