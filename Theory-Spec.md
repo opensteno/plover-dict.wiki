@@ -2,43 +2,12 @@ This page is an attempt to codify what we know of as 'Plover theory' -- the sten
 
 * [Phonetics](https://github.com/openstenoproject/plover-dict/wiki/Theory-Spec-–-Phonetics)
 * [Fingerspelling](https://github.com/openstenoproject/plover-dict/wiki/Theory-Spec-–-Fingerspelling)
+* [Numbers](https://github.com/openstenoproject/plover-dict/wiki/Theory-Spec-–-Numbers)
+* [Symbols](https://github.com/openstenoproject/plover-dict/wiki/Theory-Spec-–-Symbols)
 
 # Word Starters and Enders
 
 TODO
-
-# Numbers
-
-|       | `#` + |
-| :---: | :---: |
-| **1** |  `S`  |
-| **2** |  `T`  |
-| **3** |  `P`  |
-| **4** |  `H`  |
-| **5** |  `A`  |
-| **0** |  `O`  |
-| **6** | `-F`  |
-| **7** | `-P`  |
-| **8** | `-L`  |
-| **9** | `-T`  |
-
-- When multiple of the keys above are pressed with the `#` key, the digits are output in steno order: `#STPHAOFPLT` = 1234506789.
-- To invert steno order, add `EU`: `#H-FT` = 469, `#EUFT` = 964. (On hobbyist writers with thumbers, replace with either only `E` or only `U`.)
-- To double a single digit, add `-D`: `#A` = 5, `#AD` = 55.
-- To write 00, add `-Z`: `#P` = 3, `#P-Z` = 300.
-
-# Symbols
-
-### Punctuation
-
-|  **.**  |  **,**  |  **?**  |    **!**    |
-| :-----: | :-----: | :-----: | :---------: |
-| `TP-PL` | `KW-BG` | `KW-PL` |   `TP-BG`   |
-| `-FPLT` | `-RBGS` | `STPH`  | `STPH-FPLT` |
-
-| **:** | **;** | **(** | **)** |
-| :-----: | :-----: | :-----: | :---------: |
-| `-FRPLT` | `-FRBGS` | `PREPB` | `PRE*PB` |
 
 # Mandatories
 
