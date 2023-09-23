@@ -4,34 +4,72 @@ This page is an attempt to codify what we know of as 'Plover theory' -- the sten
 
 ### Left Bank
 
-|  IPA | Spelling | Chord     |   IPA | Spelling | Chord     |   IPA | Spelling | Chord          |
-| ---: | :------- | :-------- | ----: | :------- | :-------- | ----: | :------- | :------------- |
-|  /m/ | **m**    | `PH`      |   /g/ | **g**    | `TKPW`    |  /sk/ | **sc**   | `SK`           |
-|  /n/ | **n**    | `TPH`     |       | **gh**   | `TKPW`    |       | **sch**  | `SK`           |
-|      | **gn**   | `TPH`     |       | **gu**   | `TKPW`    |       | **sk**   | `SK`           |
-|      | **kn**   | `TPH`     |  /gl/ | **gl**   | `TKPWHR`  | /skl/ | **scl**  | `SKHR`         |
-|  /p/ | **p**    | `P`       |  /gr/ | **gr**   | `TKPWR`   | /skr/ | **scr**  | `SKR`          |
-| /pl/ | **pl**   | `PHR`     |   /f/ | **f**    | `TP`      | /skw/ | **squ**  | `SKW`          |
-| /pr/ | **pr**   | `PR`      |       | **ph**   | `TP`      |  /sl/ | **sl**   | `SHR`          |
-|  /b/ | **b**    | `PW`      |  /fl/ | **fl**   | `TPHR`    |  /sw/ | **sw**   | `SW`           |
-| /bl/ | **bl**   | `PWHR`    |  /fr/ | **fr**   | `TPR`     |   /z/ | **z**    | `S*`, `STKPW*` |
-| /br/ | **br**   | `PWR`     |   /v/ | **v**    | `SR`      |   /ʃ/ | **sh**   | `SH`           |
-|  /t/ | **t**    | `T`       |   /θ/ | **th**   | `TH`      |       | **sch**  | `SH`, `SKH`    |
-|      | **th**   | `TH`      |  /θr/ | **thr**  | `THR`     |  /ʃr/ | **shr**  | `SHR`          |
-| /tr/ | **tr**   | `TR`      |  /θw/ | **thw**  | `TWH`     |  /ʃw/ | **schw** | `SKWH`         |
-| /tw/ | **tw**   | `TW`      |   /ð/ | **th**   | `TH`      |   /ʒ/ | **g**    | `SKWR`         |
-|  /d/ | **d**    | `TK`      |   /s/ | **s**    | `S`       |   /h/ | **h**    | `H`            |
-|  /k/ | **k**    | `K`       |       | **sc**   | `S`, `SK` |       | **wh**   | `WH`           |
-|      | **c**    | `K`       |       | **c**    | `S`, `KR` |   /r/ | **r**    | `R`            |
-|      | **ch**   | `K`, `KH` |  /sm/ | **sm**   | `SPH`     |       | **rh**   | `R`            |
-| /kl/ | **cl**   | `KHR`     |  /sn/ | **sn**   | `STPH`    |       | **wr**   | `WR`           |
-|      | **chl**  | `KHR`     |  /sp/ | **sp**   | `SP`      |   /l/ | **l**    | `HR`           |
-|      | **kl**   | `KHR`     | /spl/ | **spl**  | `SPHR`    |   /j/ | **y**    | `KWR`          |
-| /kr/ | **cr**   | `KR`      | /spr/ | **spr**  | `SPR`     |   /w/ | **w**    | `W`            |
-|      | **chr**  | `KR`      |  /st/ | **st**   | `ST`      |       | **wh**   | `WH`           |
-|      | **kr**   | `KR`      | /str/ | **str**  | `STR`     |  /tʃ/ | **ch**   | `KH`           |
-| /kw/ | **qu**   | `KW`      |       |          |           |  /dʒ/ | **j**    | `SKWR`         |
-|      |          |           |       |          |           |       | **g**    | `SKWR`         |
+|   IPA |          | Chord          |
+| ----: | :------- | :------------- |
+|   /m/ | **m**    | `PH`           |
+|   /n/ | **n**    | `TPH`          |
+|   /p/ | **p**    | `P`            |
+|  /pl/ | **pl**   | `PHR`          |
+|  /pr/ | **pr**   | `PR`           |
+|   /b/ | **b**    | `PW`           |
+|  /bl/ | **bl**   | `PWHR`         |
+|  /br/ | **br**   | `PWR`          |
+|   /t/ | **t**    | `T`            |
+|       | **th**   | `TH`           |
+|  /tr/ | **tr**   | `TR`           |
+|  /tw/ | **tw**   | `TW`           |
+|   /d/ | **d**    | `TK`           |
+|   /k/ | **k**    | `K`            |
+|       | **ch**   | `K`, `KH`      |
+|  /kl/ | **kl**   | `KHR`          |
+|  /kr/ | **kr**   | `KR`           |
+|  /ks/ | **xc**   | `KP`           |
+|  /kw/ | **qu**   | `KW`           |
+|   /g/ | **g**    | `TKPW`         |
+|  /gl/ | **gl**   | `TKPWHR`       |
+|  /gr/ | **gr**   | `TKPWR`        |
+|  /gz/ | **x**    | `KP`           |
+|   /f/ | **f**    | `TP`           |
+|  /fl/ | **fl**   | `TPHR`         |
+|  /fr/ | **fr**   | `TPR`          |
+|   /v/ | **v**    | `SR`           |
+|   /θ/ | **th**   | `TH`           |
+|  /θr/ | **thr**  | `THR`          |
+|  /θw/ | **thw**  | `TWH`          |
+|   /ð/ | **th**   | `TH`           |
+|   /s/ | **s**    | `S`            |
+|       | **sc**   | `S`, `SK`      |
+|       | **c**    | `S`, `KR`      |
+|       | **sw**   | `SW`           |
+|  /sm/ | **sm**   | `SPH`          |
+|  /sn/ | **sn**   | `STPH`         |
+|  /sp/ | **sp**   | `SP`           |
+| /spl/ | **spl**  | `SPHR`         |
+| /spr/ | **spr**  | `SPR`          |
+|  /st/ | **st**   | `ST`           |
+| /str/ | **str**  | `STR`          |
+|  /sk/ | **sk**   | `SK`           |
+| /skl/ | **scl**  | `SKHR`         |
+| /skr/ | **scr**  | `SKR`          |
+| /skw/ | **squ**  | `SKW`          |
+|  /sl/ | **sl**   | `SHR`          |
+|  /sw/ | **sw**   | `SW`           |
+|   /z/ | **z**    | `S*`, `STKPW*` |
+|   /ʃ/ | **sh**   | `SH`           |
+|       | **sch**  | `SH`, `SKH`    |
+|  /ʃr/ | **shr**  | `SHR`          |
+|  /ʃw/ | **schw** | `SKWH`         |
+|   /ʒ/ | **g**    | `SKWR`         |
+|   /h/ | **h**    | `H`            |
+|       | **wh**   | `WH`           |
+|   /r/ | **r**    | `R`            |
+|       | **wr**   | `WR`           |
+|   /l/ | **l**    | `HR`           |
+|   /j/ | **y**    | `KWR`          |
+|   /w/ | **w**    | `W`            |
+|       | **wh**   | `WH`           |
+|  /tʃ/ | **ch**   | `KH`           |
+|  /dʒ/ | **j**    | `SKWR`         |
 
 ### Vowels
 
@@ -69,7 +107,73 @@ resolving homophone conflicts.
 
 ### Right Bank
 
-TODO
+|    IPA |           | Chord                |
+| -----: | :-------- | :------------------- |
+|    /m/ | **m**     | `-PL`                |
+|   /mp/ | **mp**    | `-FRP`, `*PL`        |
+|   /mb/ | **mb**    | `-FRB`, `*PL`        |
+|    /n/ | **n**     | `-PB`                |
+|   /nt/ | **nt**    | `-PBT`               |
+|   /nd/ | **nd**    | `-PBD`               |
+|   /ns/ | **nce**   | `-PBS`               |
+|   /nz/ | **nz**    | `-PBZ`               |
+|  /ntʃ/ | **nch**   | `-FRPB`              |
+|  /ndʒ/ | **nge**   | `-PBG`               |
+|    /ŋ/ | **ng**    | `-PBG`               |
+|   /ŋg/ | **ng**    | `-PBG`               |
+|   /ŋk/ | **nk**    | `*PBG`               |
+|   /ŋθ/ | **ngth**  | `*PBGT`, `-PBG`      |
+|    /p/ | **p**     | `-P`                 |
+|   /pt/ | **pt**    | `-PT`                |
+|    /b/ | **b**     | `-B`                 |
+|    /t/ | **t**     | `-T`                 |
+|    /d/ | **d**     | `-D`                 |
+|    /k/ | **k**     | `-BG`                |
+| /kʃən/ | **kshun** | `-BGS`               |
+|    /g/ | **g**     | `-G`                 |
+|    /f/ | **f**     | `-F`                 |
+|   /ft/ | **ft**    | `-FT`                |
+|    /v/ | **v**     | `*F`                 |
+|    /θ/ | **th**    | `*T`                 |
+|    /ð/ | **the**   | `*T`                 |
+|    /s/ | **s**     | `-S`                 |
+|   /sp/ | **sp**    | `-FP`                |
+|   /st/ | **st**    | `-FT`, `*S`          |
+|   /sk/ | **sk**    | `-FBG`               |
+|    /z/ | **z**     | `-Z`                 |
+|  /zəm/ | **sm**    | `-FPL`               |
+|    /ʃ/ | **sh**    | `-RB`                |
+|  /ʃən/ | **shun**  | `-GS`                |
+|  /ʃəl/ | **shul**  | `-RBL`               |
+|    /ʒ/ | **zh**    | `-PBLG`              |
+|    /r/ | **r**     | `-R`                 |
+|   /rm/ | **rm**    | `-RPL`               |
+|   /rn/ | **rn**    | `-RPB`               |
+|   /rp/ | **rm**    | `-RP`                |
+|   /rb/ | **rb**    | `-RB`                |
+|   /rt/ | **rt**    | `-RT`                |
+|   /rd/ | **rd**    | `-RD`                |
+|   /rk/ | **rk**    | `-RBG`               |
+|   /rg/ | **rg**    | `-RG`                |
+|   /rf/ | **rf**    | `-FR`, `*FR`         |
+|   /rv/ | **rv**    | `-FRB`, `-R/*F`      |
+|   /rs/ | **rs**    | `-RS`                |
+|  /rst/ | **rst**   | `-FRT`, `*RS`        |
+|   /rz/ | **rz**    | `-RZ`                |
+|   /rʃ/ | **rsh**   | `-R/*RB`             |
+|  /rtʃ/ | **rch**   | `-FRPB`, `-R/*FP`    |
+|  /rdʒ/ | **rj**    | `-RPBLG`             |
+|    /l/ | **l**     | `-L`                 |
+|   /lp/ | **lp**    | `-L/*P`, `-P`, `-PL` |
+|   /lt/ | **lt**    | `-LT`                |
+|   /lk/ | **lk**    | `*LG`, `-L/*BG`      |
+|   /lf/ | **lf**    | `-FL`                |
+|   /lv/ | **lv**    | `-FL`                |
+|   /lθ/ | **lth**   | `*LT`                |
+|   /lʃ/ | **lsh**   | `-L/*RB`             |
+|   /tʃ/ | **ch**    | `-FP`                |
+|   /dʒ/ | **j**     | `-PBLG`              |
+|   /ks/ | **x**     | `-BGS`               |
 
 # Fingerspelling
 
